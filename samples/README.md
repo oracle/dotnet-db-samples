@@ -16,7 +16,7 @@ Running ODP.NET Core Samples from Command Line
 1) Install .NET Core SDK from Microsoft's website: https://dotnet.microsoft.com/download
 2) Open a terminal such as PowerShell, command prompt, or bash. Enter the following commands to create and setup your ODP.NET Core sample: <br>
   A) dotnet new console --output (Sample Name) <br>
-  B) dotnet add package Oracle.ManagedDataAccess.Core --version (e.g. 23.26.3)
+  B) dotnet add package Oracle.ManagedDataAccess.Core --version (e.g. 23.26.4)
 4) Replace the contents of Program.cs with the GitHub sample code of interest.
 5) Insert your user id, password, and data source. The sample will have its own README or comments to indicate additional configuration that may be required.
 6) Run using the following command: dotnet run --project (Sample Name)
@@ -164,6 +164,10 @@ Ref Cursor
 * Sample 5: Demonstrates how a DataSet can be populated from an OracleRefCursor object. <br>
 * Sample 6: Demonstrates how to populate a DataSet with multiple REF Cursors selectively. <br>
 * Sample 7: Demonstrates how to selectively obtain OracleDataReader objects from REF Cursors.
+
+SQL Script Execution
+---------------
+* Sample: Demonstrates using ODP.NET SQL Script Execution with parameters with an Oracle database.
 
 Statement Cache
 ---------------

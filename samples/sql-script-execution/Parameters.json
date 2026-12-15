@@ -1,0 +1,21 @@
+[
+  {
+    "name": "param1",
+    "type": "NUMBER",
+    "direction": "Output"
+  },
+  {
+    "name": "param2",
+    "type": "VARCHAR2",
+    "size": 32,
+    "value": "John",
+    "direction": "Input"
+  },
+  {
+    "name": "p_message",
+    "type": "VARCHAR2",
+    "size": 40,
+    "value": "This ",
+    "direction": "InputOutput"
+  }
+] 
